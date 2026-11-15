@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="5.0.0"></a>
+## [5.0.0](https://www.github.com/JaCraig/TestFountain/releases/tag/v5.0.0) (2026-11-15)
+
+### Features
+
+* Target .NET 10/11 and update dependencies ([72acff7](https://www.github.com/JaCraig/TestFountain/commit/72acff794ce496f71c0fda7226edaa4e4fb70d91))
+
+### Breaking Changes
+
+* Target .NET 10/11 and update dependencies ([72acff7](https://www.github.com/JaCraig/TestFountain/commit/72acff794ce496f71c0fda7226edaa4e4fb70d91))
+
 <a name="4.1.20"></a>
 ## [4.1.20](https://www.github.com/JaCraig/TestFountain/releases/tag/v4.1.20) (2026-11-08)
 

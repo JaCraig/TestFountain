@@ -1,6 +1,6 @@
 name: Dependabot Reviewer
 
-on: pull_request_target
+on: pull_request
 
 permissions:
   pull-requests: write
@@ -8,5 +8,5 @@ permissions:
 
 jobs:
   review-dependabot-pr:
-    if: ${{ github.event.pull_request.user.login == 'dependabot[bot]' }}
+    if: ${{ github.event.pull_request.user.login == 'dependabot[bot]' && github.repository == 'JaCraig/TestFountain' }}
     uses: JaCraig/Centralized-Workflows/.github/workflows/dependabot-reviewer.yml@main

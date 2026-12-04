@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="5.0.1"></a>
+## [5.0.1](https://www.github.com/JaCraig/TestFountain/releases/tag/v5.0.1) (2026-12-04)
+
+### Bug Fixes
+
+* **dependabot:** ensure proper formatting in configuration ([9594e7b](https://www.github.com/JaCraig/TestFountain/commit/9594e7b986ba44a410197711afa1c60da4773ea6))
+
 <a name="5.0.0"></a>
 ## [5.0.0](https://www.github.com/JaCraig/TestFountain/releases/tag/v5.0.0) (2026-11-15)
 
